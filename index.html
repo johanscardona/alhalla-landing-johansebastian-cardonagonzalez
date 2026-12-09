@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Valhalla</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header id="home" class="encabezado">
+    <div class="contenedor-nav">
+      <a class="logo">Valhalla</a>
+
+      <nav class="navegacion">
+        <ul>
+          <li><a>Inicio</a></li>
+          <li><a>Nosotros</a></li>
+          <li><a>Servicios</a></li>
+          <li><a>Preguntas</a></li>
+          <li><a>Testimonios</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="contenedor-hero">
+      <h1>
+        <span class="texto-acento">Soluciones inteligentes para hacer crecer</span> 
+        tu negocio en línea
+      </h1>
+      
+      <p class="hero-descripcion">
+        Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te ayudamos a lanzar software confiable.
+      </p>
+
+      <form class="hero-form" action="#" method="POST">
+        <input 
+          type="email" 
+          placeholder="Ingresa tu correo electrónico" 
+          required 
+          aria-label="Correo electrónico"
+        >
+        <button type="submit">Suscribirme</button>
+      </form>
+    </div>
+  </section>
+  <section id="about" class="nosotros">
+    <div class="contenedor-nosotros">
+      <div class="nosotros-imagen">
+        <img 
+          src="img/persona-programando.png" 
+          alt="persona programando"
+        >
+      </div>
+      <div class="nosotros-contenido">
+        <span class="etiqueta">Nosotros</span>
+        <h2>El mejor lugar para auditar tu software</h2>
+        <p>
+          Combinamos revisiones humanas y herramientas automáticas para encontrar errores, 
+          vulnerabilidades y deuda técnica. Te entregamos un reporte claro, con prioridades y pasos 
+          concretos para corregir.
+        </p>
+      </div>
+
+    </div>
+  </section>
+  <section id="services" class="servicios">
+    <div class="contenedor-servicios">
+      <div class="servicios-header">
+        <span class="etiqueta">Cómo funciona</span>
+        <h2>Acompañamos a equipos en toda Latinoamérica</h2>
+        <p>
+          Startups, agencias y áreas de TI confían en nosotros para mantener su software sano mientras crecen.
+        </p>
+      </div>
+      <div class="servicios-grid">
+        <article class="tarjeta-servicio">
+          <div class="servicio-icono" aria-hidden="true">
+           🚀
+          </div>
+          <h3>Publicación</h3>
+          <p>Planea, revisa y publica cada versión con controles de calidad automáticos.</p>
+        </article>
+        <article class="tarjeta-servicio">
+          <div class="servicio-icono" aria-hidden="true">
+          📉
+          </div>
+          <h3>Analítica</h3>
+          <p>Mide el rendimiento de tu aplicación y recibe reportes fáciles de entender.</p>
+        </article>
+        <article class="tarjeta-servicio">
+          <div class="servicio-icono" aria-hidden="true">
+           🧘🧘‍♀️
+          </div>
+          <h3>Acompañamiento</h3>
+          <p>Un auditor asignado resuelve tus dudas y revisa contigo cada hallazgo.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section id="faq" class="faq-boletin">
+    <div class="contenedor-faq">
+      <div class="faq-lista">
+        <span class="etiqueta">Preguntas frecuentes</span>
+        <h2>Resolvemos tus dudas</h2>
+
+        <div class="acordeon">
+          <details class="faq-item" open>
+            <summary>¿Cómo me registro en el servicio?</summary>
+            <p>Déjanos tu correo y un asesor te contactará en menos de 24 horas.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>¿Qué debo preparar antes de empezar?</summary>
+            <p>Acceso de lectura a tu repositorio y una breve descripción de tu producto.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>¿Mi empresa necesita un equipo técnico propio?</summary>
+            <p>No. Nuestro reporte está pensado para que cualquier persona del negocio entienda las prioridades.</p>
+          </details>
+        </div>
+      </div>
+      <aside class="tarjeta-boletin">
+        <h3>¿Cómo podemos ayudarte?</h3>
+        <p>Suscríbete a nuestro boletín y recibe novedades sobre seguridad y buenas prácticas.</p>
+        <form class="boletin-form" action="#" method="POST">
+          <input 
+            type="email" 
+            placeholder="Tu correo electrónico" 
+            required 
+            aria-label="Correo electrónico para el boletín"
+          >
+          <button type="submit">Suscribirme</button>
+        </form>
+      </aside>
+
+    </div>
+  </section>
+  <section id="testimonials" class="testimonios">
+    <div class="contenedor-testimonios">
+            <div class="testimonios-header">
+        <span class="etiqueta">Testimonios</span>
+        <h2>Lo que dicen nuestros clientes</h2>
+      </div>
+      <div class="carrusel-testimonios">
+                <article id="testimonial-1" class="tarjeta-testimonio">
+          <div class="comillas" aria-hidden="true">“</div>
+          <p class="testimonio-texto">
+            Encontraron en una semana problemas que llevábamos meses sin ver. El reporte fue clarísimo.
+          </p>
+          <div class="autor-info">
+            <div class="autor-avatar">AO</div>
+            <div>
+              <h3 class="autor-nombre">Amelia Ortiz</h3>
+              <span class="autor-cargo">Gerente general</span>
+            </div>
+          </div>
+        </article>
+        <article id="testimonial-2" class="tarjeta-testimonio">
+          <div class="comillas" aria-hidden="true">“</div>
+          <p class="testimonio-texto">
+            Su revisión nos ayudó a lanzar la nueva versión sin incidentes. Ahora auditamos cada trimestre.
+          </p>
+          <div class="autor-info">
+            <div class="autor-avatar">JR</div>
+            <div>
+              <h3 class="autor-nombre">Jacobo Restrepo</h3>
+              <span class="autor-cargo">CTO</span>
+            </div>
+          </div>
+        </article>
+        <article id="testimonial-3" class="tarjeta-testimonio">
+          <div class="comillas" aria-hidden="true">“</div>
+          <p class="testimonio-texto">
+            Por fin un reporte técnico que todo el equipo entiende. Las prioridades quedaron claras desde el día uno.
+          </p>
+          <div class="autor-info">
+            <div class="autor-avatar">MQ</div>
+            <div>
+              <h3 class="autor-nombre">TL Yissus</h3>
+              <span class="autor-cargo">Líder de producto</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <nav class="carrusel-indicadores" aria-label="Navegación de testimonios">
+        <a href="#testimonial-1" aria-label="Ver testimonio 1">1</a>
+        <a href="#testimonial-2" aria-label="Ver testimonio 2">2</a>
+        <a href="#testimonial-3" aria-label="Ver testimonio 3">3</a>
+      </nav>
+
+    </div>
+  </section>
+  <footer class="footer">
+    <div class="contenedor-footer">
+      <p class="footer-copy">© 2026 Valhalla. Todos los derechos reservados.</p>
+
+      <nav class="footer-links" aria-label="Enlaces del pie de página">
+        <a href="#about">Nosotros</a>
+        <a href="#services">Servicios</a>
+        <a href="#testimonials">Testimonios</a>
+        <a href="#home" class="volver-arriba">Volver arriba ↑</a>
+      </nav>
+
+    </div>
+  </footer>
+</body>
+</html>
